@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77c3469f15bbea6449a93974939d5c01, type: 3}
+  m_Name: StyleDatabase
+  m_EditorClassIdentifier: 
+  entries:
+  - id: 0
+    title: ++HEADSHOT
+    description: Dispara directo en la cabeza a un enemigo
+    color: {r: 0.95129967, g: 0.2245282, b: 1, a: 1}
+    points: 200
+  - id: 1
+    title: +Disrespectfull
+    description: xdxddxx
+    color: {r: 0.20018458, g: 1, b: 0, a: 1}
+    points: 100
+  - id: 2
+    title: +++My Mom  is kinda homeless
+    description: pls speed
+    color: {r: 1, g: 0.5442262, b: 0, a: 1}
+    points: 300
+  - id: 3
+    title: +Nuh huh
+    description: Sal de vision de un enemigo
+    color: {r: 1, g: 0.09517647, b: 0, a: 1}
+    points: 50
+  - id: 4
+    title: +SLICED
+    description: Sal de vision de un enemigo
+    color: {r: 0.2980392, g: 0.92692906, b: 1, a: 1}
+    points: 50
+  - id: 5
+    title: +++GODLIKE
+    description: Sal de vision de un enemigo
+    color: {r: 1, g: 0.9871196, b: 0.7905661, a: 1}
+    points: 500

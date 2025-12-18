@@ -1,0 +1,70 @@
+# =============== #
+# UNITY - BASICS  #
+# =============== #
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# =============== #
+# ASSET STORE     #
+# =============== #
+Assets/AssetStoreTools*
+
+# =============== #
+# VISUAL STUDIO   #
+# =============== #
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# =============== #
+# CRASH & REPORT  #
+# =============== #
+sysinfo.txt
+*.stacktrace
+
+# =============== #
+# GENERATED META  #
+# =============== #
+ExportedObj/
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# =============== #
+# OS TRASH        #
+# =============== #
+.DS_Store
+Thumbs.db
+
+# =============== #
+# PLASTIC SCM     #
+# =============== #
+.wm/
+.plastic/
+
+# =============== #
+# IDEs            #
+# =============== #
+.idea/
+*.DotSettings.user
+
+# JetBrains Rider
+.idea/
+*.ipr
+*.iws
+*.sln.iml
