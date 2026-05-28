@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      BG_Mountains_0: 8590964497315869679
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

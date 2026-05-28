@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Image_fx (4)-Photoroom_0: 6097530428306459080
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
